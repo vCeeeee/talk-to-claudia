@@ -1,0 +1,17 @@
+# Signing keys. Never commit these.
+*.p12
+*.jks
+*.keystore
+
+# 26 MB, made from https://alphacephei.com/vosk/models/vosk-model-small-de-0.15.zip with tools/shrink-model.
+app/src/main/assets/model-de/
+/vosk-model-*/
+
+.gradle/
+build/
+*.apk
+*.class
+__pycache__/
+.DS_Store
+.idea/
+local.properties

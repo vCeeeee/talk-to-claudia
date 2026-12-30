@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Talk to Claudia</string>
+    <string name="helper_description">Startet den Sprachmodus der Claude-App und tippt während der Fahrt auf "Zum Fortsetzen tippen". Liest nur den Bildschirm der Claude-App und, falls du die automatische PIN-Eingabe einschaltest, die Zifferntasten des Sperrbildschirms. Diese App hat keinen Internetzugriff.</string>
+    <style name="Invisible" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

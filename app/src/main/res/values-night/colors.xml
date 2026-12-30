@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hero">#A81F4B</color>
+    <color name="ground">#1B1216</color>
+    <color name="card">#2A1C22</color>
+    <color name="line">#3B2A31</color>
+    <color name="ink">#FBEFEC</color>
+    <color name="dim">#C3A9AE</color>
+    <color name="accent">#FFBE96</color>
+    <color name="warn">#FFC94D</color>
+    <color name="on">#FFD0AE</color>
+    <color name="knob_on">#4A0B20</color>
+    <color name="off">#55414A</color>
+    <color name="knob_off">#C3A9AE</color>
+</resources>

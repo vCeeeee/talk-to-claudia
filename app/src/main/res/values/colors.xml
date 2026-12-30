@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="berry">#B4234F</color>
+    <color name="hero">#B4234F</color>
+    <color name="on_hero">#FFF3EC</color>
+    <color name="pixel">#FFD0AE</color>
+    <color name="pixel_off">#26FFFFFF</color>
+    <color name="action">#FFD0AE</color>
+    <color name="on_action">#4A0B20</color>
+    <color name="ground">#FBF1EF</color>
+    <color name="card">#FFFFFF</color>
+    <color name="line">#F1E1DF</color>
+    <color name="ink">#2B1119</color>
+    <color name="dim">#7C5C64</color>
+    <color name="accent">#A81F4B</color>
+    <color name="warn">#9A4B00</color>
+    <color name="on">#B4234F</color>
+    <color name="knob_on">#FFFFFF</color>
+    <color name="off">#D3BEC1</color>
+    <color name="knob_off">#FFFFFF</color>
+</resources>
